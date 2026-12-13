@@ -16,7 +16,7 @@ public class IssueOrderResponseDTO {
     private final String shopName;
 
     public IssueOrderResponseDTO(Long id, String orderNumber, IssueOrderStatus status, LocalDateTime requestedAt,
-                                 String recipientName, String deliveryAddress, String shopName) {
+            String recipientName, String deliveryAddress, String shopName) {
         this.id = id;
         this.orderNumber = orderNumber;
         this.status = status;
@@ -31,11 +31,31 @@ public class IssueOrderResponseDTO {
                 o.getRecipientName(), o.getDeliveryAddress(), o.getShop().getName());
     }
 
-    public Long getId() { return id; }
-    public String getOrderNumber() { return orderNumber; }
-    public IssueOrderStatus getStatus() { return status; }
-    public LocalDateTime getRequestedAt() { return requestedAt; }
-    public String getRecipientName() { return recipientName; }
-    public String getDeliveryAddress() { return deliveryAddress; }
-    public String getShopName() { return shopName; }
+    public Long getId() {
+        return id;
+    }
+
+    public String getOrderNumber() {
+        return orderNumber;
+    }
+
+    public IssueOrderStatus getStatus() {
+        return status;
+    }
+
+    public LocalDateTime getRequestedAt() {
+        return requestedAt;
+    }
+
+    public String getRecipientName() {
+        return recipientName;
+    }
+
+    public String getDeliveryAddress() {
+        return deliveryAddress;
+    }
+
+    public String getShopName() {
+        return shopName;
+    }
 }
